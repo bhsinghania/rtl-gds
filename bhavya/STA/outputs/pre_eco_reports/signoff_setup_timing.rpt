@@ -1,0 +1,15 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 0.00
+	-max_paths 10
+	-sort_by slack
+Design : AHB_top
+Version: W-2024.09-SP1
+Date   : Mon Jul  6 06:19:57 2026
+****************************************
+
+No paths with slack less than 0.00.
+
+1

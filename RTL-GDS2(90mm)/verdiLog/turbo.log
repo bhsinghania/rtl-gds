@@ -1,0 +1,2 @@
+Command Line: /usr/synopsys/verdi/U-2023.03-SP2-7/platform/LINUXAMD64/bin/Novas -i -simflow -simBin ./simv -simOpt  
+uname(Linux ws2v.trg.vlsiexpert.in 4.18.0-553.el8_10.x86_64 #1 SMP Fri May 24 13:05:10 UTC 2024 x86_64)

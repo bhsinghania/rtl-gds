@@ -1,0 +1,6 @@
+outputs/AHB_top_signoff.spef.CMAX_125.spef for scenarios: 
+	 scenario: default, corner type: late
+
+outputs/AHB_top_signoff.spef.CMIN_125.spef for scenarios: 
+	 scenario: default, corner type: early
+

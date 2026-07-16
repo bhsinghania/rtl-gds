@@ -1,0 +1,7 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1783166603.416420585, "rt":2.18, "ut":0.03, "st":0.02}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1783166603.208436709}
+{"VCS_COMP_START_TIME": 1783166603.208436709}
+{"VCS_COMP_END_TIME": 1783166605.626705632}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -kdb -debug_access+all -timescale=1ns/1ps +error+1000 outputs/AHB_netlist.v ../AHB_tb.v saed32_stubs.v"}
+{"vcs1": {"peak_mem": 533356}}

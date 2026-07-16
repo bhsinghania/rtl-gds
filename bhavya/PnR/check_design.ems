@@ -1,0 +1,19 @@
+<Database>
+versionNumber:2
+Name/ve/ws_home/ws_bhavya_1/bhavya/PnR/check_design.ems
+Creation TimeMon Jul  6 05:26:34 2026
+Modified TimeMon Jul  6 05:26:34 2026
+Design NameAHB_top
+Library NameAHB_fc_lib
+</Database>
+<RuleCount>
+DFT-0111
+MV-0272
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+DFT-011Informationreason10
+MV-027WarningtieNetHRESP1[ get_net { HRESP } ]8
+MV-027WarningtieNetHREADYOUT1[ get_net { HREADYOUT } ]8
+</Messages>

@@ -1,0 +1,6 @@
+Command exited with non-zero status 3
+{"comelab":{"timestamp_begin":1783166099.314329698, "rt":0.00, "ut":0.00, "st":0.00}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1783166099.152802383}
+{"VCS_COMP_START_TIME": 1783166099.152802383}
+{"VCS_COMP_END_TIME": 1783166099.339299052}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -kdb -debug_access+all AHB.v AHB_tb.v"}

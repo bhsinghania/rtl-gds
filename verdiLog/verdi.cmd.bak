@@ -1,0 +1,44 @@
+debImport "-sv"
+wvCreateWindow
+wvOpenFile -win $_nWave2 {/ve/ws_home/ws_bhavya_1/ahb_wave.fsdb}
+verdiWindowResize -win $_Verdi_1 "0" "27" "879" "706"
+verdiWindowResize -win $_Verdi_1 "0" "27" "879" "706"
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -win $_nWave2
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+simSetSimulator "-vcssv" -exec "/ve/ws_home/ws_bhavya_1/bhavya/simv" -args
+nsMsgSwitchTab -tab general
+debImport "-dbdir" "/ve/ws_home/ws_bhavya_1/bhavya/simv.daidir"
+debLoadSimResult /ve/ws_home/ws_bhavya_1/bhavya/ahb_wave.fsdb
+wvCreateWindow
+verdiSetActWin -win $_nWave3
+wvAddAllSignals -win $_nWave3
+verdiDockWidgetMaximize -dock windowDock_nWave_3
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollDown -win $_nWave3 0
+wvScrollDown -win $_nWave3 0
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollDown -win $_nWave3 0
+wvScrollDown -win $_nWave3 0
+wvScrollDown -win $_nWave3 0
+wvSetCursor -win $_nWave3 74576.767677 -snap {("G1" 22)}
+debExit

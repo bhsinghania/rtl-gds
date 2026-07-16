@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : AHB_top
+Version: V-2023.12-SP4
+Date   : Sat Jul  4 18:35:26 2026
+****************************************
+
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: /data/labs/RTL2GDSII_TESTCASE/ref/lib/stdcell_rvt/saed32rvt_tt0p78vn40c.db)
+
+Number of ports:                          109
+Number of nets:                         17697
+Number of cells:                        17598
+Number of combinational cells:          15512
+Number of sequential cells:              2084
+Number of macros/black boxes:               0
+Number of buf/inv:                       1530
+Number of references:                      37
+
+Combinational area:              38861.159322
+Buf/Inv area:                     2324.146929
+Noncombinational area:           13787.820737
+Macro/Black Box area:                0.000000
+Net Interconnect area:           34756.399440
+
+Total cell area:                 52648.980059
+Total area:                      87405.379499
+1

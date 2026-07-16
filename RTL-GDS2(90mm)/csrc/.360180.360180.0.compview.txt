@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1783589079.523646792, "rt":2.75, "ut":0.07, "st":0.06}}
+{"vcselab":{"timestamp_begin":1783589082.304488611, "rt":2.44, "ut":0.08, "st":0.03}}
+{"link":{"timestamp_begin":1783589084.772793657, "rt":0.09, "ut":0.07, "st":0.02}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1783589079.356842407}
+{"VCS_COMP_START_TIME": 1783589079.356842407}
+{"VCS_COMP_END_TIME": 1783589084.914108511}
+{"VCS_USER_OPTIONS": "-sverilog -full64 -debug_access+all -kdb AHB.v AHB_tb.v"}
+{"vcs1": {"peak_mem": 534004}}
+{"vcselab": {"peak_mem": 235332}}

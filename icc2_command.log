@@ -1,0 +1,8 @@
+#@ # 
+#@ # Running icc2_shell Version V-2023.12-SP4 for linux64 -- Jun 03, 2024
+#@ # Date:   Mon Jul  6 05:07:46 2026
+#@ # Run by: ws_bhavya_1@ws2v.trg.vlsiexpert.in
+#@ 
+
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+source -verbose -echo /ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl

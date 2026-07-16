@@ -1,0 +1,4 @@
+Invoking simulator...
+Verdi>/ve/ws_home/ws_bhavya_1/bhavya/simv -sml=verdi +fsdb+gate=off -ucli2Proc -ucli
+verdiSetActWin -win $_InteractiveConsole_4
+debExit

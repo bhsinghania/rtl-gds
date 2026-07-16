@@ -1,0 +1,7 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1783170721.509589156, "rt":3.03, "ut":0.43, "st":0.08}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1783170721.318462193}
+{"VCS_COMP_START_TIME": 1783170721.318462193}
+{"VCS_COMP_END_TIME": 1783170724.582784842}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -kdb -debug_access+all -timescale=1ns/1ps +error+1000 outputs/AHB_netlist.v ../AHB_tb.v -v /data/labs/RTL2GDSII_TESTCASE/ref/lib/stdcell_rvt/verilog/saed32nm.v"}
+{"vcs1": {"peak_mem": 534012}}

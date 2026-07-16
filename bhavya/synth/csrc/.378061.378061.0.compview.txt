@@ -1,0 +1,5 @@
+{"vcs1":{"timestamp_begin":1783166140.301124917, "rt":2.02, "ut":0.02, "st":0.02}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1783166140.101959882}
+{"VCS_COMP_START_TIME": 1783166140.101959882}
+{"VCS_COMP_END_TIME": 1783166142.341626078}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -kdb -debug_access+all -timescale=1ns/1ps +error+1000 outputs/AHB_netlist.v ../AHB_tb.v saed32_stubs.v"}

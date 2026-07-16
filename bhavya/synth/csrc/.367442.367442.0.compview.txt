@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1783165227.327331304, "rt":3.90, "ut":1.48, "st":0.11}}
+{"vcselab":{"timestamp_begin":1783165231.256721639, "rt":2.60, "ut":0.30, "st":0.05}}
+{"link":{"timestamp_begin":1783165233.876628736, "rt":0.11, "ut":0.08, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1783165227.120280368}
+{"VCS_COMP_START_TIME": 1783165227.120280368}
+{"VCS_COMP_END_TIME": 1783165234.042250453}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -kdb -debug_access+all -timescale=1ns/1ps -ignore_unresolved_modules +define+GLS_RESET_DELAY outputs/AHB_netlist.v ../AHB_tb.v saed32_stubs.v"}
+{"vcs1": {"peak_mem": 544504}}
+{"vcselab": {"peak_mem": 261396}}

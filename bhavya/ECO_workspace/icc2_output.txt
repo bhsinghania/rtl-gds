@@ -1,0 +1,62 @@
+ 
+                              IC Compiler II (TM)
+
+                Version V-2023.12-SP4 for linux64 - Jun 03, 2024
+                           Base build date 2024/05/13
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+Information: Loading library file '/ve/ws_home/ws_bhavya_1/bhavya/ECO_workspace/AHB_fc_lib' (FILE-007)
+Information: Loading library file '/data/labs/RTL2GDSII_TESTCASE/ref/lib/ndm/saed32rvt_c.ndm' (FILE-007)
+Information: User units loaded from library 'saed32rvt_c' (LNK-040)
+Opening block 'AHB_fc_lib:AHB_top_eco_done.design' in edit mode
+Using libraries: AHB_fc_lib saed32rvt_c
+Warning: In library AHB_fc_lib, no block views exist for block AHB_top. (LNK-064)
+Visiting block AHB_fc_lib:AHB_top_eco_done.design
+Design 'AHB_top' was successfully linked.
+****************************************
+Report : Data Mismatches
+Version: V-2023.12-SP4
+Date   : Mon Jul  6 06:40:30 2026
+****************************************
+No mismatches exist on the design.
+Information: Fill shapes with 'active_fill' purpose will be skipped from output DEF. (DEFW-032)
+---------------------------------------
+Number of Written DEF Constructs
+---------------------------------------
+VERSION                        : 1
+DIVIDERCHAR                    : 1
+BUSBITCHARS                    : 1
+DESIGN                         : 1
+UNITS                          : 1
+PROPERTYDEFINITIONS            : 1
+DIEAREA                        : 1
+ROW                            : 164
+TRACKS                         : 20
+VIAS                           : 2
+COMPONENTS                     : 19722
+PINS                           : 111
+PINPROPERTIES                  : 109
+SPECIALNETS                    : 11674
+NETS                           : 19827
+Maximum memory usage for this session: 451.32 MB
+Maximum memory usage for this session including child processes: 451.32 MB
+CPU usage for this session:      5 seconds (  0.00 hours)
+Elapsed time for this session:      9 seconds (  0.00 hours)
+Thank you for using IC Compiler II.
+

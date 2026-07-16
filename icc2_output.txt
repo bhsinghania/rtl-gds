@@ -1,0 +1,71 @@
+ 
+                              IC Compiler II (TM)
+
+                Version V-2023.12-SP4 for linux64 - Jun 03, 2024
+                           Base build date 2024/05/13
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+########################################################################
+# Create/Open Design Library
+########################################################################
+create_lib \
+    -technology /data/labs/RTL2GDSII_TESTCASE/ref/tech/milkyway/saed32nm_1p9m_mw.tf \
+    -ref_libs {/data/labs/RTL2GDSII_TESTCASE/ref/lib/ndm/saed32rvt_c.ndm} \
+    AHB_fc_lib
+Information: Loading technology file '/data/labs/RTL2GDSII_TESTCASE/ref/tech/milkyway/saed32nm_1p9m_mw.tf' (FILE-007)
+{AHB_fc_lib}
+current_lib AHB_fc_lib
+{AHB_fc_lib}
+########################################################################
+# Read Parasitic Technology (TLU+)
+########################################################################
+read_parasitic_tech \
+    -tlup /data/labs/RTL2GDSII_TESTCASE/ref/tech/star_rcxt/saed32nm_1p9m_Cmax.tluplus \
+    -layermap /data/labs/RTL2GDSII_TESTCASE/ref/tech/star_rcxt/saed32nm_tf_itf_tluplus.map \
+    -name CMAX
+1
+read_parasitic_tech \
+    -tlup /data/labs/RTL2GDSII_TESTCASE/ref/tech/star_rcxt/saed32nm_1p9m_Cmin.tluplus \
+    -layermap /data/labs/RTL2GDSII_TESTCASE/ref/tech/star_rcxt/saed32nm_tf_itf_tluplus.map \
+    -name CMIN
+1
+read_verilog ../synth/outputs/AHB_netlist.v -top AHB_top
+Error: File '../synth/outputs/AHB_netlist.v' cannot be found using search_path of: '.'. (FILE-002)
+Information: script '/ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl'
+                stopped at line 27 due to error. (CMD-081)
+Extended error info:
+
+    while executing
+"read_verilog ../synth/outputs/AHB_netlist.v -top AHB_top"
+    (file "/ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl" line 27)
+ -- End Extended Error Info
+Error  when sourcing file /ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl
+       Tcl stack follows:
+
+    while executing
+"read_verilog ../synth/outputs/AHB_netlist.v -top AHB_top"
+    (file "/ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl" line 27)
+    invoked from within
+"source -verbose -echo /ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl"
+    (in namespace eval "::" script line 1)
+    invoked from within
+"namespace eval :: {source -verbose -echo /ve/ws_home/ws_bhavya_1/bhavya/pnr/setup.tcl}"
+    (in namespace eval "::" script line 1)
+    invoked from within
+"namespace eval :: $source_cmd "

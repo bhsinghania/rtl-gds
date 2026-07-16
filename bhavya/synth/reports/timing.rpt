@@ -1,0 +1,65 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'AHB_top' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : AHB_top
+Version: V-2023.12-SP4
+Date   : Sat Jul  4 18:35:26 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+  Startpoint: addr_reg[3]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: HRDATA[4] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  AHB_top            70000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  addr_reg[3]/CLK (DFFARX1_RVT)            0.00 #     0.00 r
+  addr_reg[3]/Q (DFFARX1_RVT)              0.29       0.29 r
+  U13806/Y (AND2X1_RVT)                    0.54       0.83 r
+  U18170/Y (NAND3X0_RVT)                   0.31       1.14 f
+  U18171/Y (AO22X1_RVT)                    0.27       1.41 f
+  U18175/Y (INVX0_RVT)                     0.22       1.63 r
+  U18176/Y (AND3X1_RVT)                    0.26       1.89 r
+  U12855/Y (AND2X1_RVT)                    0.36       2.26 r
+  U13042/Y (NBUFFX4_RVT)                   0.68       2.94 r
+  U19948/Y (AO22X1_RVT)                    0.81       3.75 r
+  U19951/Y (NOR4X0_RVT)                    0.23       3.98 f
+  U19962/Y (NAND3X0_RVT)                   0.15       4.13 r
+  U19968/Y (OR2X1_RVT)                     0.18       4.31 r
+  U19969/Y (OA21X1_RVT)                    0.19       4.50 r
+  U19970/Y (AO221X1_RVT)                   0.19       4.69 r
+  U19971/Y (AO221X1_RVT)                   0.20       4.89 r
+  U19972/Y (AO221X1_RVT)                   0.20       5.09 r
+  U19973/Y (AO222X2_RVT)                   0.29       5.38 r
+  HRDATA[4] (out)                          1.84       7.22 r
+  data arrival time                                   7.22
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  output external delay                   -2.00       8.00
+  data required time                                  8.00
+  -----------------------------------------------------------
+  data required time                                  8.00
+  data arrival time                                  -7.22
+  -----------------------------------------------------------
+  slack (MET)                                         0.78
+
+
+1
